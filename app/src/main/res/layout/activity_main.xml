@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blood-connect"
+        android:textColor="#D50000"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Register as Donor"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnEmergency"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Emergency Alert"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#D50000"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnDonors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Donors"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#1565C0"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
